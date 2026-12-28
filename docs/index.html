@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Horizon 每日摘要</title>
+<style>body{font-family:system-ui,sans-serif;max-width:760px;margin:2rem auto;padding:0 1rem;line-height:1.7;color:#111}a{color:#0969da}li{margin:.3rem 0}</style>
+</head>
+<body>
+<h1>Horizon 每日摘要</h1>
+<h2>Horizon 每日速递 - 2026-12-28</h2>
+<p>&gt; 从 41 条内容中筛选出 4 条重要资讯。</p>
+<p>---</p>
+<p><strong>科技新闻</strong></p>
+<p>1. [lusor-ai/lusor：在云端大规模部署真实移动设备的 TypeScript 项目](#item-tech-news-1) ⭐️ 7.0/10</p>
+<p>2. [opendatalab/MinerU：面向大模型工作流的开源文档解析工具](#item-tech-news-2) ⭐️ 7.0/10</p>
+<p>3. [JSON Huang：在 GPU 上解析 JSON 的并行算法探索](#item-tech-news-3) ⭐️ 7.0/10</p>
+<p>4. [Google DeepMind 开始为 Gemini 模型部署密码分析防护](#item-tech-news-4) ⭐️ 7.0/10</p>
+<p>---</p>
+<h3>科技新闻</h3>
+<p>&lt;a id=&quot;item-tech-news-1&quot;&gt;&lt;/a&gt;</p>
+<h4><a href="https://github.com/lusor-ai/lusor">lusor-ai/lusor：在云端大规模部署真实移动设备的 TypeScript 项目</a> ⭐️ 7.0/10</h4>
+<p>lusor-ai/lusor 是一个采用 TypeScript 编写的开源项目，旨在为移动端 AI 智能体在云端大规模部署真实的 iPhone 和 Android 手机设备。该仓库单日新增超过 900 颗星标，总星标数已达 2,258 颗，受到了开源社区的广泛关注。目前项目主要聚焦于通过云端真实移动设备基础设施来支持 AI 智能体的运行。</p>
+<p>github · lusor-ai · 12月28日 13:25</p>
+<p><strong>「背景」</strong> 传统的移动端 AI 智能体测试与自动化通常依赖于本地模拟器或受限的虚拟化环境，在处理真实设备交互时面临规模化部署和硬件成本的挑战。通过云端基础设施直接调度真实移动设备，可以为智能体提供更接近实际用户的运行环境。</p>
+<p><strong>「影响」</strong> 移动端 AI 开发者和自动化测试团队可以借助该项目在云端批量管理和运行真实的 iOS 与 Android 设备，从而降低大规模真机测试与智能体交互的基建门槛。</p>
+<p><strong>标签</strong>: `#Artificial Intelligence`, `#Mobile Development`, `#Cloud Infrastructure`, `#TypeScript`, `#Open Source`</p>
+<p>---</p>
+<p>&lt;a id=&quot;item-tech-news-2&quot;&gt;&lt;/a&gt;</p>
+<h4><a href="https://github.com/opendatalab/MinerU">opendatalab/MinerU：面向大模型工作流的开源文档解析工具</a> ⭐️ 7.0/10</h4>
+<p>opendatalab 推出的 MinerU 是一款使用 Python 编写的开源文档转换工具，旨在将 PDF 和 Office 等复杂文档转换为适用于大模型和智能体工作流的干净 Markdown 及 JSON 格式。该项目在 GitHub 上备受关注，目前已累计获得 87,872 枚星标。</p>
+<p>github · opendatalab · 12月28日 13:25</p>
+<p><strong>「背景」</strong> 在大语言模型与智能体应用开发中，如何准确解析包含复杂版面、表格和公式的 PDF 文档一直是一个关键的数据预处理瓶颈。</p>
+<p><strong>「影响」</strong> AI 从业者和软件工程师可以利用该工具优化非结构化文档的数据管道，从而提升大模型微调和检索增强生成（RAG）系统的数据质量。</p>
+<p><strong>标签</strong>: `#artificial intelligence`, `#open source`, `#data processing`, `#python`, `#document parsing`</p>
+<p>---</p>
+<p>&lt;a id=&quot;item-tech-news-3&quot;&gt;&lt;/a&gt;</p>
+<h4><a href="http://chunkofcoal.com/posts/gpu-json/">JSON Huang：在 GPU 上解析 JSON 的并行算法探索</a> ⭐️ 7.0/10</h4>
+<p>开发者介绍了一种名为“JSON Huang”的 GPU 端 JSON 解析算法，并公开了名为 pleasant 的相关项目实现与基准测试进展。作者正致力于通过 GPU 计算图分析优化该算法，旨在实现超越 CPU 端 simdjson 解析器的吞吐量与能效表现。</p>
+<p>hackernews · matthewmatthew · 12月27日 16:51 · <a href="https://news.ycombinator.com/item?id=51075712">社区讨论</a></p>
+<p><strong>「背景」</strong> 传统 JSON 解析高度依赖 CPU，而诸如 simdjson 等现代 CPU 解析器已广泛利用 SIMD 指令来加速结构化文本的解析。将该类任务迁移至 GPU 通常会采用前缀扫描等并行算法，以期在大规模并发场景下榨取硬件性能。</p>
+<p><strong>「社区讨论」</strong> 评论者指出 GPU 内存带宽、调度延迟以及 PCIe 传输开销是此类方案的主要瓶颈，并认为对于小文件而言 GPU 方案的开销可能掩盖其并行优势。另有开发者分享了在 DBMS 引擎中结合 GPU 后端处理自由格式 JSON 以桥接 OLTP 和 OLAP 的实际应用场景。</p>
+<p><strong>标签</strong>: `#GPU`, `#Algorithms`, `#Performance`, `#Parsing`, `#Hardware`</p>
+<p>---</p>
+<p>&lt;a id=&quot;item-tech-news-4&quot;&gt;&lt;/a&gt;</p>
+<h4><a href="https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/">Google DeepMind 开始为 Gemini 模型部署密码分析防护</a> ⭐️ 7.0/10</h4>
+<p>Google DeepMind 已开始为其最新的 Carbon 和 Neon Gemini 模型部署专用的密码分析防护，并更新了生成式 AI 禁止使用政策，以防止模型被用于削弱广泛使用的加密方案。DeepMind 预计该防护只会影响极少数特定请求，开发者依然可以使用 Gemini 将代码迁移到后量子加密、进行安全审查，以及生成教学和数学证明。该公司承认新防护可能会产生误报并拒绝合法请求，目前正在持续改进以减少误报率。</p>
+<p>telegram · zaihuapd · 12月27日 16:20</p>
+<p><strong>「背景」</strong> 随着量子计算的发展，传统加密算法面临被破解的风险，这促使相关机构和技术开发商加快推进向后量子密码学的迁移。此前在 12 月 2 日，美国相关机构曾呼吁加快向后量子加密迁移。</p>
+<p><strong>「影响」</strong> 使用 Gemini 进行密码学相关开发的工程师需要注意政策变化带来的使用限制，但在后量子迁移和常规安全审查方面的合法需求仍会得到支持。</p>
+<p><strong>标签</strong>: `#artificial intelligence`, `#cryptography`, `#security`, `#google deepmind`, `#gemini`</p>
+<p>---</p>
+<footer><small>source: horizon-2026-12-28-zh.md</small></footer>
+</body>
+</html>
