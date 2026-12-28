@@ -62,9 +62,9 @@ def main():
         "<meta charset=\"utf-8\">\n"
         "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n"
         "<title>Horizon 每日摘要</title>\n"
-        "<style>body{font-family:system-ui,sans-serif;max-width:760px;"
-        "margin:2rem auto;padding:0 1rem;line-height:1.7;color:#111}"
-        "a{color:#0969da}li{margin:.3rem 0}</style>\n</head>\n<body>\n"
+        "<style>*{box-sizing:border-box}body{font-family:system-ui,-apple-system,'PingFang SC','Microsoft YaHei',sans-serif;max-width:1100px;background:#101116;color:#e8e9ec;"
+        "margin:0 auto;padding:24px 20px 48px;line-height:1.75}h1{font-size:28px;margin:8px 0 4px}h1::before{content:'📰 ';color:#e5484d}h2{font-size:22px;color:#fff}h3{color:#e5484d;font-size:15px;letter-spacing:.08em;margin-top:32px}h4{background:#1b1d24;border:1px solid #262933;border-radius:14px;padding:16px 18px 4px;margin:18px 0 0;font-size:17px;line-height:1.5}p,li{color:#c9ccd4}"
+        "a{color:#7ab8ff;text-decoration:none}a:hover{text-decoration:underline}li{margin:.35rem 0}strong{color:#fff}footer{color:#8a8f9c;margin-top:36px;border-top:1px solid #262933;padding-top:14px}</style>\n</head>\n<body>\n"
         "<h1>Horizon 每日摘要</h1>\n" + body +
         f"\n<footer><small>source: {source}</small></footer>\n</body>\n</html>\n"
     )
