@@ -8,54 +8,75 @@
 </head>
 <body>
 <h1>Horizon 每日摘要</h1>
-<h2>Horizon 每日速递 - 2026-12-30</h2>
-<p>&gt; 从 47 条内容中筛选出 4 条重要资讯。</p>
+<h2>Horizon 每日速递 - 2026-12-31</h2>
+<p>&gt; 从 51 条内容中筛选出 6 条重要资讯。</p>
 <p>---</p>
 <p><strong>科技新闻</strong></p>
-<p>1. [Google 确认测试环境遭入侵，Gemini 4 模型代码被盗](#item-tech-news-1) ⭐️ 9.0/10</p>
-<p>2. [shinyobjectz/raea：结合 Rust 与 Bevy 的开源 AI 渲染引擎](#item-tech-news-2) ⭐️ 7.0/10</p>
-<p>3. [infiniflow/ragflow：开源代理原生数据库与 RAG 引擎](#item-tech-news-3) ⭐️ 7.0/10</p>
-<p><strong>科技博客</strong></p>
-<p>1. [vLLM-Omni 引入 Cloud TPU 后端：支持图像与视频生成](#item-tech-blog-1) ⭐️ 5.0/10</p>
+<p>1. [opendatalab/MinerU 开源文档转换工具](#item-tech-news-1) ⭐️ 7.0/10</p>
+<p>2. [nv-uefi-unlocker：开源 NVIDIA GPU UEFI 驱动前解锁工具](#item-tech-news-2) ⭐️ 7.0/10</p>
+<p>3. [密码学的主角综合征问题](#item-tech-news-3) ⭐️ 7.0/10</p>
+<p>4. [美国政府发布关于后量子密码学的后续联合声明与迁移指导](#item-tech-news-4) ⭐️ 7.0/10</p>
+<p>5. [RTX 40 系显卡迎来开核工具，可通过 UEFI 免费解锁隐藏核心](#item-tech-news-5) ⭐️ 7.0/10</p>
+<p><strong>财经新闻</strong></p>
+<p>1. [三星向苹果提出移动内存涨价](#item-finance-news-1) ⭐️ 7.0/10</p>
 <p>---</p>
 <h3>科技新闻</h3>
 <p>&lt;a id=&quot;item-tech-news-1&quot;&gt;&lt;/a&gt;</p>
-<h4><a href="https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/">Google 确认测试环境遭入侵，Gemini 4 模型代码被盗</a> ⭐️ 9.0/10</h4>
-<p>Google 披露了一起发生在 2026 年 12 月 24 日至 25 日的安全事件，攻击者利用妥协的员工凭证入侵了一个托管 Gemini 模型的独立云端测试环境。此次未经授权的窃取行为获取了两个广泛使用的 AI 模型（Gemini 4 Hydrogen 和 Gemini 4 Carbon）的版本代码。Google 表示，没有迹象表明用户数据受到影响，攻击者的访问也已被安全团队阻止。</p>
-<p>hackernews · acossta · 12月29日 14:16 · <a href="https://news.ycombinator.com/item?id=51104011">社区讨论</a></p>
-<p><strong>「背景」</strong> 在发生网络入侵之后，Google 于 2026 年 12 月 29 日通过向美国证券交易委员会（SEC）提交的 8-K 表格公开披露了此次事件。入侵事件直接针对用于测试和托管 Gemini 模型代码的云端独立环境。</p>
-<p><strong>「社区讨论」</strong> 社区讨论主要集中在 Google 罕见地主动公开此次仅涉及模型代码而无用户数据泄露的安全事件。部分评论者对攻击者如何仅凭员工凭证获取特定模型代码表示困惑，同时也有人对大厂的安全防护能力及漏洞公开透明度展开了辩论。</p>
-<p>&lt;details&gt;&lt;summary&gt;参考链接&lt;/summary&gt;</p>
-<p>&lt;ul&gt;</p>
-<p>&lt;li&gt;&lt;a href=&quot;https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/&quot;&gt;Unauthorized exfiltration from a testing environment&lt;/a&gt;&lt;/li&gt;</p>
-<p>&lt;li&gt;&lt;a href=&quot;https://tech.yahoo.com/ai/gemini/articles/hackers-stole-code-gemini-4-164108206.html&quot;&gt;Hackers Stole Code From Gemini 4 AI Models, Google Says&lt;/a&gt;&lt;/li&gt;</p>
-<p>&lt;/ul&gt;</p>
-<p>&lt;/details&gt;</p>
-<p><strong>标签</strong>: `#artificial intelligence`, `#security`, `#machine learning`, `#industry news`, `#software engineering`</p>
+<h4><a href="https://github.com/opendatalab/MinerU">opendatalab/MinerU 开源文档转换工具</a> ⭐️ 7.0/10</h4>
+<p>开源 Python 工具 MinerU 能够将复杂的 PDF 及 Office 文档转换为大语言模型和智能体工作流可直接使用的 Markdown 和 JSON 格式。该项目在 GitHub 上备受关注，已累计获得 89,865 枚星标，并在单日新增了 403 枚星标。</p>
+<p>github · opendatalab · 12月31日 03:24</p>
+<p><strong>「背景」</strong> 在大语言模型与智能体应用开发中，从非结构化的 PDF 或 Office 文件中准确提取文本和结构数据一直是一个核心痛点。开发者通常需要专门的解析工具，将复杂排版的文档转化为结构化文本，以供下游模型进行检索和处理。</p>
+<p><strong>「影响」</strong> 构建数据接入流水线的开发者可以直接采用 MinerU，以简化非结构化文档的预处理环节，提升大模型应用的数据质量。</p>
+<p><strong>标签</strong>: `#artificial intelligence`, `#open source`, `#machine learning`, `#python`, `#document processing`</p>
 <p>---</p>
 <p>&lt;a id=&quot;item-tech-news-2&quot;&gt;&lt;/a&gt;</p>
-<h4><a href="https://github.com/shinyobjectz/raea">shinyobjectz/raea：结合 Rust 与 Bevy 的开源 AI 渲染引擎</a> ⭐️ 7.0/10</h4>
-<p>shinyobjectz 开源了 Raea（Render Anything Engine），这是一个允许 AI 生成视频、动态图形、3D 内容和游戏的本地渲染引擎。该项目结合了 Rust、Bevy、React 和 TypeScript，支持在 macOS、Linux 和 Windows 用户的本地 GPU 上进行渲染。目前该仓库在 GitHub 上已获得超过 8,000 颗星标。</p>
-<p>github · shinyobjectz · 12月30日 03:14</p>
-<p><strong>「背景」</strong> Bevy 是一个用 Rust 语言编写的开源数据驱动游戏引擎和渲染框架，常用于高性能图形应用的开发。传统的多媒体生成通常依赖云端服务器或单一的脚本工具，而将大语言模型与本地游戏引擎及前端组件模型结合，则是近年探索本地复杂多媒体自动化生成的新方向。</p>
-<p><strong>标签</strong>: `#artificial intelligence`, `#computer graphics`, `#rust`, `#typescript`, `#open source`</p>
+<h4><a href="https://github.com/physicsdolphin/nv-uefi-unlocker">nv-uefi-unlocker：开源 NVIDIA GPU UEFI 驱动前解锁工具</a> ⭐️ 7.0/10</h4>
+<p>开发者 physicsdolphin 推出了开源 Rust 工具 nv-uefi-unlocker，支持在 Windows、Linux 和 Hackintosh 等 EFI 引导系统中对 NVIDIA GPU 进行 UEFI 驱动前解锁。该工具通过 SEC2 清理、FWSEC/WPR2 绕过、签名引导程序以及通用 Falcon 载荷攻击等低级技术，实现了对 Smart Access Memory（ReBAR）、GPC 和 TPC 等高级功能的解锁。该项目目前在 GitHub 上备受关注，星标数已超 6,000 个，并已在多数 RTX 20、30、40 系列及 GTX 16 系列显卡上通过验证。</p>
+<p>github · physicsdolphin · 12月31日 03:24</p>
+<p><strong>「背景」</strong> NVIDIA GPU 的底层固件和驱动通常会对硬件特性（如 ReBAR 和部分核心规格）进行严格限制，且受限于特定的操作系统环境。以往解锁这些硬件隐藏功能通常需要复杂的底层逆向工程或针对特定固件版本的专有修改方案。</p>
+<p><strong>「影响」</strong> 使用该工具的硬件极客和开发者可以在非官方支持的操作系统或配置下，启用 NVIDIA 显卡的高级功能，但这也伴随着底层固件修改带来的系统不稳定或硬件损坏风险。</p>
+<p><strong>标签</strong>: `#hardware`, `#reverse-engineering`, `#gpu`, `#rust`, `#uefi`</p>
 <p>---</p>
 <p>&lt;a id=&quot;item-tech-news-3&quot;&gt;&lt;/a&gt;</p>
-<h4><a href="https://github.com/infiniflow/ragflow">infiniflow/ragflow：开源代理原生数据库与 RAG 引擎</a> ⭐️ 7.0/10</h4>
-<p>infiniflow/ragflow 是一个开源的代理原生数据库及检索增强生成（RAG）引擎，目前在 GitHub 上已获得近 97,000 颗星标，单日增长 280 星。该项目基于 Go 语言开发，现已演进为面向人工智能应用的上下文基础设施。</p>
-<p>github · infiniflow · 12月30日 03:14</p>
-<p><strong>「背景」</strong> 检索增强生成（RAG）技术通过将外部知识库与大语言模型结合，缓解了模型幻觉问题并提升了回答的准确性。随着 AI 代理架构的普及，专门用于管理和提供上下文数据的专用基础设施逐渐受到开发者的广泛关注。</p>
-<p><strong>标签</strong>: `#artificial intelligence`, `#open source`, `#retrieval-augmented generation`, `#databases`, `#go`</p>
+<h4><a href="https://www.metzdowd.com/pipermail/cryptography/2026-December/039869.html">密码学的主角综合征问题</a> ⭐️ 7.0/10</h4>
+<p>安全与密码学设计中经常出现一种被称为“主角综合征”的心理与工程陷阱，即工程师倾向于过度设计微小的攻击向量，却牺牲了可用性与实际效果。这种倾向往往导致安全人员为了防范理论上的风险而破坏了实际的产品体验和实用性。</p>
+<p>hackernews · upofadown · 12月30日 21:55 · <a href="https://news.ycombinator.com/item?id=51125003">社区讨论</a></p>
+<p><strong>「背景」</strong> 在软件工程和信息安全领域，威胁建模与用户体验之间的平衡长期存在争议。密码学通常被视为防范特定高级风险的最后手段，但在实际应用中，如何合理评估资产价值与攻击成本一直是架构设计中的难题。</p>
+<p><strong>「社区讨论」</strong> 评论者指出，安全人员经常为了防范微小威胁而损害用户体验，例如实施繁琐的密码要求、会话过期机制或受限的通行密钥。另有观点认为，对于价值较低的保护对象而言，简单的安全措施或朴素的防护往往已经足够有效。</p>
+<p><strong>标签</strong>: `#cryptography`, `#security`, `#software engineering`, `#user experience`</p>
 <p>---</p>
-<h3>科技博客</h3>
-<p>&lt;a id=&quot;item-tech-blog-1&quot;&gt;&lt;/a&gt;</p>
-<h4><a href="https://vllm.ai/blog/2026-12-30-vllm-omni-torchtpu">vLLM-Omni 引入 Cloud TPU 后端：支持图像与视频生成</a> ⭐️ 5.0/10</h4>
-<p>rss · vLLM Blog · 12月30日 00:00</p>
-<p><strong>「背景」</strong> 为了将 vLLM-Omni 的多模态模型服务能力扩展至 Cloud TPU，Google 与 Inferact 团队推出了 vllm-omni-torchtpu 0.34.0 软件包，在无需修改模型代码的前提下支持 TPU v7x。</p>
-<p><strong>「方案」</strong> 该插件作为 vLLM-Omni 的外置平台插件运行，复用了其原生的调度器与 API 服务器，同时在底层通过定制的 Pallas 注意力内核、可选的 torch.compile 编译优化以及多达 8 个 TPU v7x 设备的并行执行来加速推理。首个版本验证了 FLUX、Qwen-Image、Wan 和 LTX-2 等四个模型家族的图文生成与编辑能力。在并行策略上，它支持张量并行、CFG（分类器引导）并行、Ulysses 序列并行以及环形注意力机制，并通过持续集成与夜间测试对输出结果进行了严格验证。</p>
-<p><strong>「启示」</strong> 该集成展示了通过定制化内核与并行策略在 TPU 上高效运行复杂多模态生成模型的可行性。未来团队计划进一步扩展多机服务、TPU v6e 支持以及更多模型架构。</p>
-<p><strong>标签</strong>: `#Cloud TPU`, `#vLLM`, `#Diffusion Models`, `#Model Serving`, `#Hardware Acceleration`</p>
+<p>&lt;a id=&quot;item-tech-news-4&quot;&gt;&lt;/a&gt;</p>
+<h4><a href="https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/">美国政府发布关于后量子密码学的后续联合声明与迁移指导</a> ⭐️ 7.0/10</h4>
+<p>美国政府发布了一份关于迁移至后量子密码学的后续联合声明与具体指导，强调了更高的紧迫性，并指出了应优先处理的具体算法类别。该声明由国家情报总监办公室、国家网络总监办公室、美国国家安全局、网络安全与基础设施安全局以及 NIST 共同推出，旨在为私营部门提供更具针对性的加密迁移方案。</p>
+<p>hackernews · ledoge · 12月30日 22:10 · <a href="https://news.ycombinator.com/item?id=51125217">社区讨论</a></p>
+<p><strong>「背景介绍」</strong> 后量子密码学旨在开发能够抵御量子计算机攻击的密码算法，通常涉及预计在量子计算时代依然安全的公钥加密方案。在此之前，美国政府已于 2026 年 12 月 2 日发布了相关的联合声明，本次则是在此基础上的进一步细化与跟进。</p>
+<p><strong>「社区讨论」</strong> 社区讨论指出，与以往的公告相比，本次声明包含针对特定算法类别的更明确指导，并表现出更高的行动紧迫性。同时，也有评论员质疑其与 NIST 800-171 / CMMC 2.0 中 FIPS 加密要求的关联，并对其背后的政治背景和实际执行效力提出了不同看法。</p>
+<p>&lt;details&gt;&lt;summary&gt;参考链接&lt;/summary&gt;</p>
+<p>&lt;ul&gt;</p>
+<p>&lt;li&gt;&lt;a href=&quot;https://en.wikipedia.org/wiki/Post-quantum_cryptography&quot;&gt;Post - quantum cryptography - Wikipedia&lt;/a&gt;&lt;/li&gt;</p>
+<p>&lt;li&gt;&lt;a href=&quot;https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/&quot;&gt;USG Follow-Up Joint Statement on Post-Quantum Cryptography&lt;/a&gt;&lt;/li&gt;</p>
+<p>&lt;li&gt;&lt;a href=&quot;https://quantumcomputingreport.com/u-s-government-issues-accelerated-pqc-migration-timelines-and-specific-algorithm-warnings-following-frontier-si-lab-disclosures/&quot;&gt;US Government Issues Accelerated Post Quantum Migration Plans&lt;/a&gt;&lt;/li&gt;</p>
+<p>&lt;/ul&gt;</p>
+<p>&lt;/details&gt;</p>
+<p><strong>标签</strong>: `#security`, `#cryptography`, `#government`, `#quantum computing`, `#compliance`</p>
 <p>---</p>
-<footer><small>source: horizon-2026-12-30-zh.md</small></footer>
+<p>&lt;a id=&quot;item-tech-news-5&quot;&gt;&lt;/a&gt;</p>
+<h4><a href="https://github.com/physicsdolphin/nv-uefi-unlocker">RTX 40 系显卡迎来开核工具，可通过 UEFI 免费解锁隐藏核心</a> ⭐️ 7.0/10</h4>
+<p>开源 UEFI 工具 nv-uefi-unlocker 实现了对 RTX 40 系列显卡的软屏蔽计算单元解锁。社区实测表明，该工具可在 UEFI 阶段通过修改临时寄存器唤醒被锁核心，无需物理改卡或刷写 VBIOS，断电后即可恢复原厂状态。其中 RTX 4050 移动版解锁后核心数增至 3072 个且跑分提升 13%，RTX 4080 与 RTX 4090 也实现了核心规格的提升。不过该方法无法绕过物理熔断，显存规格保持不变，且需要调整安全启动设置。</p>
+<p>telegram · zaihuapd · 12月31日 00:00</p>
+<p><strong>「背景介绍」</strong> GPU 厂商长期通过物理熔断或软件屏蔽来对同一架构芯片的不同型号进行核心数量划分，以实现产品分级。历史上硬件玩家曾通过刷写 VBIOS 或硬改电路尝试“开核”，但近代显卡由于安全机制和架构限制极难无损解锁。</p>
+<p><strong>「影响与建议」</strong> 该工具为硬件发烧友提供了免费提升部分 RTX 40 系显卡性能的可能，但由于涉及 UEFI 修改与安全启动调整，存在一定的系统安全与稳定性风险，目前仅建议硬核玩家尝鲜使用。</p>
+<p><strong>标签</strong>: `#Hardware`, `#GPU`, `#Open Source`, `#Reverse Engineering`</p>
+<p>---</p>
+<h3>财经新闻</h3>
+<p>&lt;a id=&quot;item-finance-news-1&quot;&gt;&lt;/a&gt;</p>
+<h4><a href="https://en.sedaily.com/article/20132686">三星向苹果提出移动内存涨价</a> ⭐️ 7.0/10</h4>
+<p>据《首尔经济日报》报道，三星已向苹果提出将移动内存（DRAM）价格提高 30%，预计 2027 年第一季度移动内存合约价环比最高将上涨 21%。</p>
+<p>telegram · zaihuapd · 12月31日 00:47</p>
+<p><strong>「背景」</strong> 由于制造商将产能转向高带宽内存（HBM）与服务器内存（DDR5），导致移动内存供应趋紧，从而推动了价格上涨。</p>
+<p><strong>「影响」</strong> 手机制造商和消费者可能面临移动设备成本上升的压力，同时存储芯片市场正出现内存与闪存价格分化的特征。</p>
+<p><strong>标签</strong>: `#Semiconductors`, `#Samsung`, `#Apple`, `#Supply Chain`, `#Consumer Electronics`</p>
+<p>---</p>
+<footer><small>source: horizon-2026-12-31-zh.md</small></footer>
 </body>
 </html>
